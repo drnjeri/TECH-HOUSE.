@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TECH HOUSE</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ffb6c1, #dda0dd);
+    color: #333;
+}
+
+/* Header */
+header {
+    background: rgba(255,255,255,0.9);
+    padding: 20px;
+    text-align: center;
+    animation: fadeIn 2s ease-in;
+}
+
+header h1 {
+    color: #d63384;
+    font-size: 40px;
+}
+
+nav a {
+    margin: 15px;
+    text-decoration: none;
+    color: #d63384;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+}
+
+.hero img {
+    width: 200px;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Services */
+.services {
+    padding: 40px;
+    text-align: center;
+    background: #fff0f5;
+}
+
+.service-box {
+    display: inline-block;
+    width: 250px;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.service-box:hover {
+    transform: scale(1.1);
+}
+
+/* Booking Form */
+.booking {
+    padding: 40px;
+    text-align: center;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+input, textarea {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #d63384;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ad1457;
+}
+
+/* Footer */
+footer {
+    background: #d63384;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>TECH HOUSE</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#services">Services</a>
+        <a href="#booking">Book Now</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Creative Tech Solutions for You 💻✨</h2>
+    <p>Website Creation | Graphic Design | Software Development | Technology Services</p>
+    <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="Tech Image">
+</section>
+
+<section class="services" id="services">
+    <h2>Our Services</h2>
+
+    <div class="service-box">
+        <h3>Website Creation</h3>
+        <p>Professional and responsive websites for businesses and individuals.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>Graphic Design</h3>
+        <p>Beautiful logos, posters, flyers, branding and digital designs.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>Software Development</h3>
+        <p>Custom systems, apps and management software solutions.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>Technology Services</h3>
+        <p>IT support, consultation and modern tech solutions.</p>
+    </div>
+</section>
+
+<section class="booking" id="booking">
+    <h2>Book Our Services 💕</h2>
+
+    <form>
+        <input type="text" placeholder="Your Full Name" required><br>
+        <input type="email" placeholder="Your Email" required><br>
+        <input type="tel" placeholder="Your Phone Number" required><br>
+        <textarea rows="4" placeholder="Describe the service you need"></textarea><br>
+        <button type="submit">Submit Booking</button>
+    </form>
+</section>
+
+<section id="contact" style="text-align:center; padding:40px; background:#fff0f5;">
+    <h2>Contact Us</h2>
+    <p><strong>Phone:</strong> 0702121717</p>
+    <p><strong>Email:</strong> wanjikusharon567@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 TECH HOUSE | Designed with 💖</p>
+</footer>
+
+</body>
+</html>
